@@ -1,13 +1,14 @@
 import 'package:flutter/material.dart';
 
-enum RestaurantType {
-  streetfood(color: Color.fromARGB(255, 243, 212, 33)),
-  french(color: Colors.blue),
-  italian(color: Color.fromARGB(255, 50, 190, 22)),
-  mexican(color: Color.fromARGB(171, 187, 59, 27)),
-  khmer(color: Color.fromARGB(255, 58, 206, 193));
-
+class RestaurantType {
+  final String name;
   final Color color;
 
-  const RestaurantType({required this.color});
+  const RestaurantType(this.name, this.color);
 }
+
+const khmer = RestaurantType("Khmer", Colors.orange);
+const french = RestaurantType("French", Colors.blue);
+const italian = RestaurantType("Italian", Colors.green);
+const mexican = RestaurantType("Mexican", Colors.red);
+const streetfood = RestaurantType("Street Food", Colors.brown);

@@ -26,38 +26,33 @@ class MyApp extends StatelessWidget {
       Restaurant(
         name: 'Flutter Burger',
         address: 'Street 174, Phnom Penh',
-        type: RestaurantType.khmer,
+        type: khmer,
       ),
-      
       Restaurant(
         name: 'Les croissants de Ronan',
         address: 'Sisowath Quay, Phnom Penh',
-        type: RestaurantType.french,
+        type: french,
       ),
-      
       Restaurant(
         name: 'La Pizza Del Ronano (the best)',
         address: 'BKK1, Phnom Penh',
-        type: RestaurantType.italian,
+        type: italian,
       ),
-      
       Restaurant(
         name: 'Final Tacos',
         address: 'Street Exam, Phnom Penh',
-        type: RestaurantType.mexican,
+        type: mexican,
       ),
       Restaurant(
         name: 'No money no Rice',
         address: 'BKK1, Phnom Penh',
-        type: RestaurantType.streetfood,
+        type: streetfood,
       ),
-
-       Restaurant(
+      Restaurant(
         name: 'Ronano the Besto',
         address: 'CADT, Phnom Penh',
-        type: RestaurantType.khmer,
+        type: khmer,
       ),
-       
     ];
     return result;
   }
